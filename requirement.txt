@@ -1,0 +1,26 @@
+# ─────────────────────────────────────────────────
+#  Smart Campus Entry Management System
+#  requirements.txt
+#  Install all dependencies using:
+#      pip install -r requirements.txt
+# ─────────────────────────────────────────────────
+
+# GUI framework (comes built-in with Python, listed for clarity)
+# tkinter  ← already included in standard Python installation
+
+# Webcam access and real-time video processing
+opencv-python
+
+# Barcode detection and decoding from webcam frames
+zxing-cpp
+
+# Barcode image generation (Code128 format)
+python-barcode
+
+# Image processing and display inside Tkinter
+Pillow
+
+# For pkg_resources (used by python-barcode)
+setuptools
+
+# NOTE: sqlite3 is built into Python — no installation needed
